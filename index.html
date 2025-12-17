@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agroveterinaria Cámara de Cañeros – Zona Sur</title>
+
+<style>
+:root{
+  --green:#2f6b3c;
+  --bg:#ffffff;
+  --text:#1f1f1f;
+}
+body.dark{
+  --bg:#121212;
+  --text:#ffffff;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+  font-family:Arial, Helvetica, sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  transition:.3s;
+}
+
+header{
+  background:var(--bg);
+  border-bottom:1px solid #ccc;
+}
+
+nav{
+  max-width:1200px;
+  margin:auto;
+  padding:20px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+nav img{height:60px}
+
+nav button{
+  padding:8px 14px;
+  cursor:pointer;
+}
+
+.hero{
+  padding:100px 20px;
+  text-align:center;
+  background:#e9efe9;
+}
+
+.hero h1{
+  font-size:2.5rem;
+  margin-bottom:15px;
+}
+
+.section{
+  max-width:1200px;
+  margin:auto;
+  padding:80px 20px;
+}
+
+footer{
+  background:#1c1c1c;
+  color:#ccc;
+  text-align:center;
+  padding:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <img src="logo.webp" alt="Cámara de Cañeros Zona Sur">
+    <button onclick="toggle()">Modo oscuro</button>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Agroveterinaria Cámara de Cañeros – Zona Sur</h1>
+  <p>Apoyo al productor agropecuario de Pérez Zeledón</p>
+</section>
+
+<section class="section">
+  <h2>Bienvenidos</h2>
+  <p>
+    Brindamos productos agropecuarios, veterinarios e implementos
+    para el trabajo en fincas, apoyando al sector productivo de la región.
+  </p>
+</section>
+
+<footer>
+  © Cámara de Cañeros Zona Sur
+</footer>
+
+<script>
+function toggle(){
+  document.body.classList.toggle("dark");
+}
+</script>
+
+</body>
+</html>
